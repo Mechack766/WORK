@@ -1,0 +1,152 @@
+/**
+ * SplitNav Styles (Readable Version)
+ * Original: willmyethewebsiteguy / splitNav
+ */
+
+/* ==============================
+   CSS VARIABLES (CONFIGURATION)
+================================ */
+.header {
+  --right-nav-links: 1;          /* Number of nav links moved to the right */
+  --link-spacing: 1.3rem;        /* Spacing between nav items */
+  --site-title-width: 200px;     /* Width of site title/logo */
+
+  /* Calculated widths */
+  --side-width: calc((100% - var(--site-title-width)) / 2);
+  --title-nav-width: calc(
+    var(--side-width) + var(--site-title-width)
+  );
+}
+
+/* ==============================
+   MAIN SPLIT NAV LAYOUT
+================================ */
+
+/* Left side (logo + left nav) */
+#header.wm-split-nav .header-title-nav-wrapper {
+  flex: 1 1 var(--title-nav-width);
+}
+
+/* Right nav container */
+#header.wm-split-nav .header-nav {
+  width: unset;
+  flex: 1 1 var(--side-width);
+}
+
+/* Site title sizing */
+#header.wm-split-nav
+.header-display-desktop
+.header-title {
+  width: var(--site-title-width);
+  flex: unset;
+  padding: 0 var(--title-spacing, var(--link-spacing));
+  box-sizing: border-box;
+}
+
+/* Right header actions area */
+#header.wm-split-nav
+.header-display-desktop
+.header-actions--right {
+  flex: 1 0 var(--side-width);
+  width: 100%;
+}
+
+/* Prevent logo height restrictions */
+#header.wm-split-nav
+.header-display-desktop
+.header-title-logo a,
+#header.wm-split-nav
+.header-display-desktop
+.header-title-logo img {
+  max-height: unset;
+}
+
+/* ==============================
+   NAV & ACTION STYLING
+================================ */
+
+.wm-split-nav .header-nav {
+  flex: 1;
+}
+
+.wm-split-nav .header-nav-list {
+  flex: 1;
+  display: flex;
+}
+
+/* Social icons */
+.wm-split-nav .header-actions-action--social {
+  display: inline-flex;
+}
+
+.wm-split-nav
+.header-actions--right
+.header-actions-action--social
+.icon:first-child {
+  margin-left: unset;
+}
+
+/* Fade-in effect after JS loads */
+.header-actions,
+.header-nav-list {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.wm-split-nav .header-actions,
+.wm-split-nav .header-nav-list {
+  opacity: 1;
+}
+
+/* Nav spacing */
+.header-nav-list {
+  display: flex;
+  gap: 0 var(--link-spacing);
+}
+
+/* Reset default margins */
+.wm-split-nav
+.header-nav-list
+.header-nav-item {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Right-side action spacing */
+.wm-split-nav
+.header-actions--right
+.header-actions-action {
+  margin-right: unset;
+  margin-left: var(--link-spacing);
+}
+
+/* ==============================
+   ALIGNMENT CONTROLS
+================================ */
+
+.wm-split-nav
+.header-nav-list--right {
+  justify-content: var(--right-alignment);
+}
+
+.wm-split-nav
+.header-nav-list:not(.header-nav-list--right) {
+  display: flex;
+  justify-content: var(--left-alignment);
+}
+
+/* ==============================
+   FLEXBOX GAP FALLBACK
+================================ */
+
+body.no-flexbox-gap
+.header-nav-list:not(.header-nav-list--right)
+.header-nav-item:not(:last-child) {
+  margin-right: var(--link-spacing) !important;
+}
+
+body.no-flexbox-gap
+.header-nav-list.header-nav-list--right
+.header-nav-item:not(:first-child) {
+  margin-left: var(--link-spacing) !important;
+}
