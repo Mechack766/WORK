@@ -150,4 +150,11 @@ class WMCountdownTimer {
     }, 1000);
   }
 
-  bindE
+    bindEvents() {
+      window.addEventListener("resize", () => this.resizeEvent());
+    }
+  
+    resizeEvent() {
+      this.setWidth();
+    }
+  }
