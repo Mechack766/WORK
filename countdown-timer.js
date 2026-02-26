@@ -286,19 +286,19 @@ function buildHTML(el, data) {
 
   el.innerHTML = `
     <div class="wm-countdown" data-wm-plugin="countdown-timer">
-      <div class="days countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="day-digit digit">` + 00 + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.dayTag)}</${(mergedSettings.textStyle)}></div></div>
+      <div class="days countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="day-digit digit">` + '00' + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.dayTag)}</${(mergedSettings.textStyle)}></div></div>
 
       <div class="divider day-divider"><span class="colon">:</span></div>
        
-      <div class="hours countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="hour-digit digit">` + 00 + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.hourTag)}</${(mergedSettings.textStyle)}></div></div>
+      <div class="hours countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="hour-digit digit">` + '00' + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.hourTag)}</${(mergedSettings.textStyle)}></div></div>
 
       <div class="divider hour-divider"><span class="colon">:</span></div>
     
-      <div class="minutes countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="minute-digit digit">` + 00 + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.minuteTag)}</${(mergedSettings.textStyle)}></div></div>
+      <div class="minutes countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="minute-digit digit">` + '00' + `</${(mergedSettings.digitStyle)}></div> <div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.minuteTag)}</${(mergedSettings.textStyle)}></div></div>
 
       <div class="divider minute-divider"><span class="colon">:</span></div>
     
-      <div class="seconds countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="second-digit digit">` + 00 + `</${(mergedSettings.digitStyle)}></div><div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.secondTag)}</${(mergedSettings.textStyle)}></div></div>
+      <div class="seconds countdown-section"> <div class="digits"><${(mergedSettings.digitStyle)} class="second-digit digit">` + '00' + `</${(mergedSettings.digitStyle)}></div><div class="text"><${(mergedSettings.textStyle)}>${(mergedSettings.secondTag)}</${(mergedSettings.textStyle)}></div></div>
     
     </div>
        `;
